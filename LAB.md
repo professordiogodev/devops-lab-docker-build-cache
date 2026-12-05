@@ -37,6 +37,9 @@ Fork this repository, clone your fork and run `./setup.sh`. It clones Pollie and
 ./measure.sh Dockerfile.slow
 ```
 
+> [!TIP]
+> The first run downloads the base image and installs the dependencies: it takes a few minutes. Start it, then **read Part 2 while it works**.
+
 It builds four times and prints the time, the number of cached steps and the size of the build context: (1) cold, (2) nothing changed, (3) after appending a comment to one Python file, (4) after appending a comment to `requirements.txt`. Write the four lines down.
 
 Look at line 3. You changed one comment, and the dependencies were installed again. Look at the context column: Docker uploaded the folder to the build daemon before running anything, including your 40 MB file.
