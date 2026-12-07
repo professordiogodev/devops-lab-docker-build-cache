@@ -27,7 +27,7 @@ Developers push less often because of the wait. Docker's build cache is simple a
 
 ## Part 0 - Set the scene
 
-Fork this repository, clone your fork and run `./setup.sh`. It clones Pollie and creates `data/sample.bin`, 40 MB of random bytes that stand for everything a real repository carries and an image never needs (build output, datasets, `node_modules`, a long git history). Read `Dockerfile.slow`: it is short.
+Fork this repository, clone your fork and run `./setup.sh` (without `sudo`). It clones Pollie and creates `data/sample.bin`, 40 MB of random bytes that stand for everything a real repository carries and an image never needs (build output, datasets, `node_modules`, a long git history). Read `Dockerfile.slow`: it is short.
 
 ---
 
